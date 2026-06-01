@@ -64,6 +64,10 @@ services:
       timeout: 10s
       retries: 10
       start_period: 20s
+    deploy:
+      resources:
+        limits:
+          cpus: '6.0'
 
   # One-shot: pulls llama3.1:8b into the shared volume (skipped if already cached)
   ollama-init:
